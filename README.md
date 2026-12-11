@@ -1,3 +1,4 @@
+
 # TalentHub Campus Placement Management System (v2)
 
 TalentHub is a full-stack web application that manages the college placement process end-to-end:
@@ -140,3 +141,4 @@ All demo accounts use the password `password123`.
 3. **Student** accepts or declines the offer.
 4. **Coordinator** logs in to view placement statistics and a full table of all applications
    across the system.
+#talent hub
